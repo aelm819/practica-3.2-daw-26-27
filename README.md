@@ -1,11 +1,5 @@
 # practica-3.2-daw-26-27
 
-## 1.4 Entregables
-
-**Repositorio de GitHub:** [aelm819/practica-3.2-daw-26-27](https://github.com/aelm819/practica-3.2-daw-26-27)
-
-**Documento técnico en Markdown:** [README.md](https://github.com/aelm819/practica-3.2-daw-26-27/blob/main/README.md)
-
 ### Configuración de Docker Compose
 
 El archivo `docker-compose.yml` define estos servicios:
